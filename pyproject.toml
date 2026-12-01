@@ -21,7 +21,7 @@ dependencies = [
     "requests==2.33.1",
     "mdformat==1.0.0",
     "click==8.3.2",
-    "beautifulsoup4==4.14.3",
+    "beautifulsoup4==4.15.0",
 ]
 
 [project.urls]

@@ -16,7 +16,7 @@ classifiers = [
 ]
 dependencies = [
     "readabilipy==0.3.0",
-    "markdownify==1.2.2",
+    "markdownify==1.2.4",
     "PyYAML==6.0.3",
     "requests==2.33.1",
     "mdformat==1.0.0",
